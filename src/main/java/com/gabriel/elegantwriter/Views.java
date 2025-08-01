@@ -9,5 +9,6 @@ public class Views {
 		alert.setTitle(titulo);
 		alert.setHeaderText(cabeca);
 		alert.setContentText(corpo);
+		alert.show();
 	}
 }
